@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "shopsight": {
+      "command": "node",
+      "args": [],
+      "env": {},
+      "description": "ShopSight MCP Server - E-commerce analytics tools",
+      "tools": [
+        {
+          "name": "query_sales",
+          "description": "Query historical sales data for a product SKU",
+          "endpoint": "http://localhost:8000/api/mcp/call",
+          "method": "POST"
+        },
+        {
+          "name": "compare_periods",
+          "description": "Compare sales between current and prior periods",
+          "endpoint": "http://localhost:8000/api/mcp/call",
+          "method": "POST"
+        },
+        {
+          "name": "baseline_forecast",
+          "description": "Generate baseline forecast using historical patterns",
+          "endpoint": "http://localhost:8000/api/mcp/call",
+          "method": "POST"
+        },
+        {
+          "name": "summarize_insight",
+          "description": "Summarize sales statistics into actionable insights",
+          "endpoint": "http://localhost:8000/api/mcp/call",
+          "method": "POST"
+        },
+        {
+          "name": "search_products",
+          "description": "Search for products by title or SKU",
+          "endpoint": "http://localhost:8000/api/mcp/call",
+          "method": "POST"
+        }
+      ],
+      "note": "This is a sample configuration. To use ShopSight tools with an MCP client:",
+      "instructions": [
+        "1. Ensure ShopSight API is running on http://localhost:8000",
+        "2. Query available tools: GET http://localhost:8000/api/mcp/discover",
+        "3. Call tools via: POST http://localhost:8000/api/mcp/call",
+        "4. For production use, implement full tool routing in apps/api/routers/mcp.py"
+      ]
+    }
+  }
+}

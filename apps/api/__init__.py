@@ -1,0 +1,1 @@
+"""ShopSight API application."""
